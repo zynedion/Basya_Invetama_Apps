@@ -4,6 +4,15 @@ Audit sumber: 9 November 2026. Status: persiapan repository; belum ada AAB berta
 
 ## Identitas dan konfigurasi
 
+Pembaruan lokal 2 Desember 2026: upload keystore telah dibuat di
+`android/app/basya-upload.jks` dengan alias `upload`, RSA 2048 bit, dan masa
+berlaku sampai 19 April 2054. Konfigurasi serta password acak disimpan di
+`android/key.properties`. Kedua file diabaikan Git. Sertifikat publik tersedia
+di `docs/release/basya-upload-certificate.pem`. Simpan backup keystore dan
+password di penyimpanan aman milik pengelola; jangan mengandalkan folder kerja
+ini sebagai satu-satunya salinan. Pembuatan key ini belum mencakup build AAB
+atau upload ke Play Console. Catatan audit November di bawah adalah historis.
+
 | Item | Nilai |
 | --- | --- |
 | Nama aplikasi | Basya Investama |

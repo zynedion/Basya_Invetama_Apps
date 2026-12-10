@@ -1,9 +1,15 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
+import 'package:url_launcher/url_launcher.dart';
+import '../../../core/navigation/browser_navigation_stub.dart'
+    if (dart.library.js_interop) '../../../core/navigation/browser_navigation_web.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/frosted_brand_background.dart';
 import '../data/auth_exception.dart';
 import '../data/auth_service.dart';
+import '../data/registration_options_api.dart';
 import '../domain/auth_gateway.dart';
+import 'member_registration_page.dart';
 import '../../home/presentation/investor_home_page.dart';
 import '../../home/data/home_summary_api_client.dart';
 import '../../home/domain/home_summary_gateway.dart';
@@ -27,6 +33,8 @@ class LoginPage extends StatefulWidget {
 }
 
 class _LoginPageState extends State<LoginPage> {
+  final _registrationOptions = RegistrationOptionsApi();
+  Map<String, dynamic>? _publicOptions;
   final _form = GlobalKey<FormState>();
   final _memberId = TextEditingController();
   final _password = TextEditingController();
@@ -42,6 +50,7 @@ class _LoginPageState extends State<LoginPage> {
     super.initState();
     _loginError = widget.initialMessage;
     _fillSavedUsername();
+    _loadPublicOptions();
   }
 
   Future<void> _fillSavedUsername() async {
@@ -65,18 +74,54 @@ class _LoginPageState extends State<LoginPage> {
     super.dispose();
   }
 
-  void _showInfo(String title, String message) {
-    showDialog<void>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text(title),
-        content: Text(message),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context),
-            child: const Text('Mengerti'),
+  Future<void> _loadPublicOptions() async {
+    try {
+      final data = await _registrationOptions.load();
+      if (mounted) setState(() => _publicOptions = data);
+    } catch (_) {
+      // A failed public-options request must not prevent login.
+    }
+  }
+
+  Future<void> _openHelp() => _openPublicLink(false);
+  Future<void> _openPrivacyPolicy() => _openPublicLink(true);
+
+  Future<void> _openPublicLink(bool privacy) async {
+    final uri = registrationLink(
+      privacy
+          ? _publicOptions?['legal']?['privacy_policy_url']
+          : _publicOptions?['contact']?['whatsapp_url'],
+    );
+    if (uri == null) {
+      await _loadPublicOptions();
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text(
+            'Silakan ketuk kembali. Jika belum tersedia, coba beberapa saat lagi.',
           ),
-        ],
+        ),
+      );
+      return;
+    }
+    try {
+      if (kIsWeb) {
+        openBrowserPage(uri);
+        return;
+      }
+      if (await launchUrl(uri, mode: LaunchMode.externalApplication)) return;
+    } catch (_) {
+      // Surface a recoverable failure without substituting hardcoded contacts.
+    }
+    if (!mounted) return;
+    final phone = _publicOptions?['contact']?['phone'];
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(
+          privacy
+              ? 'Kebijakan privasi belum dapat dibuka.'
+              : 'WhatsApp belum dapat dibuka.${phone is String ? ' Hubungi $phone.' : ''}',
+        ),
       ),
     );
   }
@@ -151,6 +196,7 @@ class _LoginPageState extends State<LoginPage> {
                       mainAxisAlignment: MainAxisAlignment.center,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
+                        const Spacer(),
                         const Text(
                           'Selamat datang',
                           style: TextStyle(
@@ -337,34 +383,80 @@ class _LoginPageState extends State<LoginPage> {
                             ],
                           ),
                         ),
-                        const SizedBox(height: 24),
-                        TextButton(
-                          onPressed: () => _showInfo(
-                            'Bantuan koperasi',
-                            'Silakan hubungi pengurus koperasi untuk bantuan akun Anda.',
-                          ),
-                          style: TextButton.styleFrom(
-                            foregroundColor: AppTheme.muted,
-                            padding: EdgeInsets.zero,
-                            minimumSize: const Size(0, 44),
-                          ),
-                          child: const Row(
+                        const SizedBox(height: 12),
+                        Center(
+                          child: Wrap(
+                            alignment: WrapAlignment.center,
+                            crossAxisAlignment: WrapCrossAlignment.center,
                             children: [
-                              Icon(Icons.headset_mic_outlined, size: 18),
-                              SizedBox(width: 8),
-                              Flexible(
-                                child: Text(
-                                  'Butuh bantuan? Hubungi koperasi',
-                                  style: TextStyle(
-                                    fontSize: 12,
-                                    fontWeight: FontWeight.w400,
+                              const Text(
+                                'Belum punya akun?',
+                                style: TextStyle(
+                                  color: AppTheme.muted,
+                                  fontSize: 14,
+                                ),
+                              ),
+                              TextButton(
+                                onPressed: _submitting
+                                    ? null
+                                    : () => Navigator.of(context).push(
+                                        MaterialPageRoute<void>(
+                                          builder: (_) =>
+                                              MemberRegistrationPage(
+                                                optionsApi:
+                                                    _registrationOptions,
+                                              ),
+                                        ),
+                                      ),
+                                style: TextButton.styleFrom(
+                                  foregroundColor: AppTheme.teal,
+                                  minimumSize: const Size(0, 48),
+                                  textStyle: const TextStyle(
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w700,
                                   ),
                                 ),
+                                child: const Text('Daftar sekarang'),
                               ),
                             ],
                           ),
                         ),
                         const SizedBox(height: 24),
+                        Center(
+                          child: Wrap(
+                            alignment: WrapAlignment.center,
+                            crossAxisAlignment: WrapCrossAlignment.center,
+                            children: [
+                              TextButton(
+                                onPressed: _openHelp,
+                                style: TextButton.styleFrom(
+                                  foregroundColor: AppTheme.muted,
+                                  minimumSize: const Size(0, 48),
+                                  textStyle: const TextStyle(fontSize: 13),
+                                ),
+                                child: const Text('Bantuan'),
+                              ),
+                              const Text(
+                                '\u00b7',
+                                style: TextStyle(color: AppTheme.muted),
+                              ),
+                              TextButton(
+                                key: const ValueKey(
+                                  'login-privacy-policy-button',
+                                ),
+                                onPressed: _openPrivacyPolicy,
+                                style: TextButton.styleFrom(
+                                  foregroundColor: AppTheme.muted,
+                                  minimumSize: const Size(0, 48),
+                                  textStyle: const TextStyle(fontSize: 13),
+                                ),
+                                child: const Text('Kebijakan Privasi'),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const Spacer(),
+                        const SizedBox(height: 32),
                         const Text(
                           'Tumbuh bersama, melangkah lebih jauh.',
                           style: TextStyle(
