@@ -10,6 +10,10 @@ Pemilik menjelaskan bahwa pembayaran/transfer bank dilakukan di luar aplikasi; p
 
 ## Publikasi Sites
 
+Pembaruan lokal 11 Desember 2026 menambahkan tautan `#hapus-akun`, petunjuk email dan Bantuan WhatsApp, serta ringkasan data yang dihapus/ditahan. Setelah HTML diunggah ke hosting perusahaan, gunakan `https://basyainvestama.id/kebijakan-privasi#hapus-akun` untuk kolom Delete account URL. Perubahan ini belum dipublikasikan otomatis ke hosting perusahaan maupun Sites. Pastikan pemberitahuan pembaruan kebijakan diberikan sesuai bagian 10.
+
+Tombol Bantuan pada login mengambil `contact.whatsapp_url` dari opsi registrasi backend. Pemeriksaan sumber mengonfirmasi jalur pembukaan tautan, bukan keberhasilan chat atau pelaksanaan penghapusan. Untuk kemudahan penemuan di aplikasi, sediakan label/menu eksplisit Hapus akun dan data; label Bantuan umum saja tidak membuktikan jalur penghapusan sudah cukup jelas.
+
 - Project ID: `appgprj_6b0f923fd528819185d7fa36f38db476`.
 - Alamat situs: https://basya-investama-privacy.confidentcherry9.chatgpt.site
 - Akses publik diaktifkan melalui Sites; tidak memakai daftar undangan.

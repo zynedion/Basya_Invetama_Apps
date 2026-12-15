@@ -24,6 +24,7 @@ import '../../multiguna/domain/multiguna_gateway.dart';
 import '../../multiguna/domain/multiguna_overview_data.dart';
 import '../../multiguna/presentation/multiguna_page.dart';
 import '../../profile/presentation/profile_page.dart';
+import '../../profile/presentation/delete_account_page.dart';
 import '../../savings/presentation/savings_page.dart';
 
 class MainContainer extends StatefulWidget {
@@ -335,6 +336,35 @@ class _MainContainerState extends State<MainContainer> {
             onLogout: _logout,
             loggingOut: _loggingOut,
             onEditProfile: _editProfile,
+            onDeleteAccount: widget.session?.recovery is AuthService
+                ? () {
+                    final auth = widget.session!.recovery! as AuthService;
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute<void>(
+                        builder: (_) => DeleteAccountPage(
+                          session: widget.session!,
+                          onDeleted: () async {
+                            setState(() => _loggingOut = true);
+                            await auth.clearDeletedAccount();
+                            await _lastDestination.clear();
+                            if (!mounted || !context.mounted) return;
+                            Navigator.of(context).pushAndRemoveUntil(
+                              MaterialPageRoute<void>(
+                                builder: (_) => LoginPage(
+                                  auth: auth,
+                                  summaryGateway: widget.summaryGateway,
+                                  initialMessage: 'Akun Anda berhasil dihapus.',
+                                ),
+                              ),
+                              (_) => false,
+                            );
+                          },
+                        ),
+                      ),
+                    );
+                  }
+                : null,
             onChangePassword: () {
               final auth = widget.session?.recovery;
               if (auth is AuthService) {

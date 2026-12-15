@@ -25126,6 +25126,1159 @@
           ]
         }
       ]
+    },
+    {
+      "type": "frame",
+      "id": "AtuGQ",
+      "x": 6140,
+      "y": -1400,
+      "name": "Google Play / Opsi 1 / Satu genggaman",
+      "clip": true,
+      "width": 1024,
+      "height": 500,
+      "fill": "#F5FBF8",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "MXcaU",
+          "x": 633,
+          "y": 0,
+          "name": "Bidang teal",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 130,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#003F42",
+                "position": 0
+              },
+              {
+                "color": "#006A66",
+                "position": 0.6
+              },
+              {
+                "color": "#16A990",
+                "position": 1
+              }
+            ]
+          },
+          "width": 391,
+          "height": 500
+        },
+        {
+          "type": "ellipse",
+          "id": "F6jbJ",
+          "x": 691,
+          "y": 45,
+          "name": "Lingkaran mint",
+          "fill": "#5FDEA92B",
+          "width": 410,
+          "height": 410
+        },
+        {
+          "type": "rectangle",
+          "id": "Ef1TO",
+          "x": 70,
+          "y": 58,
+          "name": "Logo Basya",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/logo/logo_basya.png",
+            "mode": "contain"
+          },
+          "width": 172,
+          "height": 34
+        },
+        {
+          "type": "text",
+          "id": "CTKmg",
+          "x": 70,
+          "y": 147,
+          "name": "Judul",
+          "fill": "#17324A",
+          "textGrowth": "fixed-width",
+          "width": 525,
+          "content": "Simpanan dan investasi\ndalam satu genggaman.",
+          "lineHeight": 1.15,
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 43,
+          "fontWeight": "800"
+        },
+        {
+          "type": "text",
+          "id": "p5qAv",
+          "x": 72,
+          "y": 290,
+          "name": "Subjudul",
+          "fill": "#4F6B68",
+          "content": "Lebih mudah bersama Basya",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 19,
+          "fontWeight": "500"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 3,
+          "id": "r3YRnc",
+          "x": 72,
+          "y": 357,
+          "name": "Garis mint",
+          "fill": "#40CDA0",
+          "width": 66,
+          "height": 5
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 24,
+          "id": "syT23",
+          "x": 663,
+          "y": 91,
+          "name": "Panel ringkasan",
+          "fill": "#FFFFFF",
+          "width": 287,
+          "height": 315
+        },
+        {
+          "type": "text",
+          "id": "FgcIe",
+          "x": 688,
+          "y": 118,
+          "name": "Panel sapaan",
+          "fill": "#17324A",
+          "content": "Ringkasan Anda",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 18,
+          "fontWeight": "800"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 18,
+          "id": "usfEX",
+          "x": 686,
+          "y": 157,
+          "name": "Panel saldo",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 130,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#003F42",
+                "position": 0
+              },
+              {
+                "color": "#006A66",
+                "position": 0.6
+              },
+              {
+                "color": "#16A990",
+                "position": 1
+              }
+            ]
+          },
+          "width": 240,
+          "height": 112
+        },
+        {
+          "type": "text",
+          "id": "OKpFe",
+          "x": 705,
+          "y": 179,
+          "name": "Label saldo",
+          "fill": "#D5F3E9",
+          "content": "Simpanan",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "cCwWE",
+          "x": 705,
+          "y": 208,
+          "name": "Nilai privat",
+          "fill": "#FFFFFF",
+          "content": "••••••••",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 29,
+          "fontWeight": "800"
+        },
+        {
+          "type": "icon",
+          "id": "bbcH0",
+          "x": 892,
+          "y": 180,
+          "name": "Ikon dompet",
+          "width": 21,
+          "height": 21,
+          "icon": "wallet",
+          "library": "lucide",
+          "fill": "#D5F3E9"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 12,
+          "id": "C33EA1",
+          "x": 688,
+          "y": 298,
+          "name": "Ikon aktivitas latar",
+          "fill": "#E5F6EF",
+          "width": 40,
+          "height": 40
+        },
+        {
+          "type": "icon",
+          "id": "AuSIa",
+          "x": 699,
+          "y": 309,
+          "name": "Ikon aktivitas",
+          "width": 18,
+          "height": 18,
+          "icon": "activity",
+          "library": "lucide",
+          "fill": "#006A66"
+        },
+        {
+          "type": "text",
+          "id": "cVn4J",
+          "x": 741,
+          "y": 302,
+          "name": "Label aktivitas",
+          "fill": "#17324A",
+          "content": "Aktivitas",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 16,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "Q3QVv",
+          "x": 741,
+          "y": 327,
+          "name": "Detail aktivitas",
+          "fill": "#6C7F7C",
+          "content": "Pantau dalam aplikasi",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 12,
+          "fontWeight": "500"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "sC2kx",
+      "x": 7240,
+      "y": -1400,
+      "name": "Google Play / Opsi 2 / Tumbuh bersama",
+      "clip": true,
+      "width": 1024,
+      "height": 500,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 130,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "#003F42",
+            "position": 0
+          },
+          {
+            "color": "#006A66",
+            "position": 0.6
+          },
+          {
+            "color": "#16A990",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "ellipse",
+          "id": "ABRVA",
+          "x": 652,
+          "y": -124,
+          "name": "Lingkaran besar",
+          "fill": "#5FDEA91C",
+          "width": 585,
+          "height": 585
+        },
+        {
+          "type": "ellipse",
+          "id": "ydgAG",
+          "x": 711,
+          "y": -64,
+          "name": "Lingkaran dalam",
+          "fill": "#5FDEA91C",
+          "width": 465,
+          "height": 465
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 12,
+          "id": "Et5DQ",
+          "x": 65,
+          "y": 54,
+          "name": "Logo background",
+          "fill": "#FFFFFF",
+          "width": 195,
+          "height": 52
+        },
+        {
+          "type": "rectangle",
+          "id": "BCW3V",
+          "x": 82,
+          "y": 67,
+          "name": "Logo Basya",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/logo/logo_basya.png",
+            "mode": "contain"
+          },
+          "width": 160,
+          "height": 28
+        },
+        {
+          "type": "text",
+          "id": "Y7KIS",
+          "x": 68,
+          "y": 154,
+          "name": "Judul",
+          "fill": "#FFFFFF",
+          "textGrowth": "fixed-width",
+          "width": 560,
+          "content": "Tumbuh bersama,\nmelangkah lebih jauh.",
+          "lineHeight": 1.15,
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 43,
+          "fontWeight": "800"
+        },
+        {
+          "type": "text",
+          "id": "G1vEym",
+          "x": 70,
+          "y": 289,
+          "name": "Subjudul",
+          "fill": "#CBF1E4",
+          "content": "Simpanan dan investasi dalam satu aplikasi",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 18,
+          "fontWeight": "500"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 3,
+          "id": "hLHQe",
+          "x": 70,
+          "y": 356,
+          "name": "Aksen",
+          "fill": "#5FDEA9",
+          "width": 66,
+          "height": 5
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 24,
+          "id": "z9mTNw",
+          "x": 689,
+          "y": 115,
+          "name": "Kartu utama",
+          "fill": "#F6FCFA",
+          "width": 265,
+          "height": 248
+        },
+        {
+          "type": "icon",
+          "id": "UzA6A",
+          "x": 716,
+          "y": 143,
+          "name": "Ikon simpanan",
+          "width": 30,
+          "height": 30,
+          "icon": "wallet",
+          "library": "lucide",
+          "fill": "#006A66"
+        },
+        {
+          "type": "text",
+          "id": "O1XK5",
+          "x": 716,
+          "y": 193,
+          "name": "Judul kartu",
+          "fill": "#17324A",
+          "content": "Simpanan",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 25,
+          "fontWeight": "800"
+        },
+        {
+          "type": "text",
+          "id": "bpqGa",
+          "x": 716,
+          "y": 231,
+          "name": "Deskripsi kartu",
+          "fill": "#5F7771",
+          "textGrowth": "fixed-width",
+          "width": 198,
+          "content": "Lihat ringkasan\ndan aktivitas Anda",
+          "lineHeight": 1.15,
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 16,
+          "fontWeight": "500"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 3,
+          "id": "W0908",
+          "x": 716,
+          "y": 316,
+          "name": "Aksen kartu",
+          "fill": "#5FDEA9",
+          "width": 66,
+          "height": 5
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "sWk44",
+      "x": 8340,
+      "y": -1400,
+      "name": "Google Play / Opsi 3 / Ringkas dan dekat",
+      "clip": true,
+      "width": 1024,
+      "height": 500,
+      "fill": "#EAF8F2",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "CNlKU",
+          "x": 0,
+          "y": 0,
+          "name": "Sisi kiri",
+          "fill": "#D3F1E4",
+          "width": 465,
+          "height": 500
+        },
+        {
+          "type": "ellipse",
+          "id": "dwkoq",
+          "x": 38,
+          "y": 50,
+          "name": "Halo",
+          "fill": "#FFFFFF70",
+          "width": 390,
+          "height": 390
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 24,
+          "id": "kzizX",
+          "x": 93,
+          "y": 111,
+          "name": "Kartu fitur",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 130,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#003F42",
+                "position": 0
+              },
+              {
+                "color": "#006A66",
+                "position": 0.6
+              },
+              {
+                "color": "#16A990",
+                "position": 1
+              }
+            ]
+          },
+          "width": 279,
+          "height": 278
+        },
+        {
+          "type": "text",
+          "id": "YVkPR",
+          "x": 122,
+          "y": 145,
+          "name": "Judul kartu",
+          "fill": "#FFFFFF",
+          "content": "Basya",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 28,
+          "fontWeight": "800"
+        },
+        {
+          "type": "text",
+          "id": "gexg8",
+          "x": 122,
+          "y": 194,
+          "name": "Keterangan kartu",
+          "fill": "#DAF8ED",
+          "content": "Simpanan",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "Q2EvFh",
+          "x": 122,
+          "y": 228,
+          "name": "Garis panel",
+          "fill": "#FFFFFF66",
+          "width": 220,
+          "height": 1
+        },
+        {
+          "type": "text",
+          "id": "B8MYk",
+          "x": 122,
+          "y": 252,
+          "name": "Label kedua",
+          "fill": "#DAF8ED",
+          "content": "Investasi",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "icon",
+          "id": "hPxpg",
+          "x": 305,
+          "y": 311,
+          "name": "Ikon arah",
+          "width": 25,
+          "height": 25,
+          "icon": "arrow-up-right",
+          "library": "lucide",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "id": "NGpz5",
+          "x": 535,
+          "y": 68,
+          "name": "Logo Basya",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/logo/logo_basya.png",
+            "mode": "contain"
+          },
+          "width": 171,
+          "height": 34
+        },
+        {
+          "type": "text",
+          "id": "RHiWv",
+          "x": 535,
+          "y": 159,
+          "name": "Judul",
+          "fill": "#17324A",
+          "textGrowth": "fixed-width",
+          "width": 425,
+          "content": "Keuangan anggota,\nlebih dekat.",
+          "lineHeight": 1.15,
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 44,
+          "fontWeight": "800"
+        },
+        {
+          "type": "text",
+          "id": "v00sg",
+          "x": 538,
+          "y": 294,
+          "name": "Subjudul",
+          "fill": "#4F6B68",
+          "textGrowth": "fixed-width",
+          "width": 390,
+          "content": "Simpanan dan investasi\ndalam satu genggaman.",
+          "lineHeight": 1.15,
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 18,
+          "fontWeight": "500"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 3,
+          "id": "Fu9J6",
+          "x": 538,
+          "y": 371,
+          "name": "Aksen",
+          "fill": "#00A67D",
+          "width": 66,
+          "height": 5
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "xbUQp",
+      "x": 9484,
+      "y": -1400,
+      "name": "Google Play / App icon / Putih bersih",
+      "clip": true,
+      "width": 512,
+      "height": 512,
+      "fill": "#FFFFFF",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "Psbbb",
+          "x": 48,
+          "y": 215,
+          "name": "Logo Basya asli",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/logo/logo_basya.png",
+            "mode": "contain"
+          },
+          "width": 416,
+          "height": 82
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "p33wl",
+      "x": 10074,
+      "y": -1400,
+      "name": "Google Play / App icon / Mint lembut",
+      "clip": true,
+      "width": 512,
+      "height": 512,
+      "fill": "#EAF8F2",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "fZlB7",
+          "x": 48,
+          "y": 215,
+          "name": "Logo Basya asli",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/logo/logo_basya.png",
+            "mode": "contain"
+          },
+          "width": 416,
+          "height": 82
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rUWf4",
+      "x": 10664,
+      "y": -1400,
+      "name": "Google Play / App icon / Teal gelap",
+      "clip": true,
+      "width": 512,
+      "height": 512,
+      "fill": "#003F42",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "yLQ6S",
+          "x": 48,
+          "y": 215,
+          "name": "Logo Basya asli",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/logo/logo_basya.png",
+            "mode": "contain"
+          },
+          "width": 416,
+          "height": 82
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "bTnxq",
+      "x": 11326,
+      "y": -1400,
+      "name": "Store screenshots / 01 / Beranda",
+      "clip": true,
+      "width": 1080,
+      "height": 1920,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 155,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "#003D40",
+            "position": 0
+          },
+          {
+            "color": "#006F69",
+            "position": 0.7
+          },
+          {
+            "color": "#0B9D8A",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "ellipse",
+          "id": "G5b20z",
+          "x": -250,
+          "y": 450,
+          "name": "Lingkaran dekoratif",
+          "fill": "#5FDEA91F",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "type": "ellipse",
+          "id": "GG6EO",
+          "x": 690,
+          "y": 1290,
+          "name": "Lingkaran aksen",
+          "fill": "#78E5BB12",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "type": "text",
+          "id": "sRCWN",
+          "x": 95,
+          "y": 112,
+          "name": "Kategori",
+          "fill": "#A8EBD5",
+          "textGrowth": "fixed-width",
+          "width": 890,
+          "content": "SIMPANAN · INVESTASI",
+          "textAlign": "center",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 27,
+          "fontWeight": "700",
+          "letterSpacing": 2
+        },
+        {
+          "type": "text",
+          "id": "yQyYy",
+          "x": 80,
+          "y": 177,
+          "name": "Judul",
+          "fill": "#FFFFFF",
+          "textGrowth": "fixed-width",
+          "width": 920,
+          "content": "Ringkasan keuangan\ndalam genggaman",
+          "lineHeight": 1.17,
+          "textAlign": "center",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 66,
+          "fontWeight": "800"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 3,
+          "id": "W7JV7U",
+          "x": 492,
+          "y": 370,
+          "name": "Aksen mint",
+          "fill": "#5FDEA9",
+          "width": 96,
+          "height": 6
+        },
+        {
+          "type": "rectangle",
+          "id": "e6vlt",
+          "x": 196,
+          "y": 450,
+          "name": "Screenshot aplikasi asli",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/store_screenshoots/iPhone-14-PRO-pwa.basyainvestama.id (3).png",
+            "mode": "contain"
+          },
+          "width": 688,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "MrL4v",
+      "x": 12506,
+      "y": -1400,
+      "name": "Store screenshots / 02 / Simpanan",
+      "clip": true,
+      "width": 1080,
+      "height": 1920,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 155,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "#003D40",
+            "position": 0
+          },
+          {
+            "color": "#006F69",
+            "position": 0.7
+          },
+          {
+            "color": "#0B9D8A",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "ellipse",
+          "id": "WpULJ",
+          "x": 460,
+          "y": 450,
+          "name": "Lingkaran dekoratif",
+          "fill": "#5FDEA91F",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "type": "ellipse",
+          "id": "mZK8T",
+          "x": -380,
+          "y": 1290,
+          "name": "Lingkaran aksen",
+          "fill": "#78E5BB12",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "type": "text",
+          "id": "y1ZAlg",
+          "x": 95,
+          "y": 112,
+          "name": "Kategori",
+          "fill": "#A8EBD5",
+          "textGrowth": "fixed-width",
+          "width": 890,
+          "content": "SIMPANAN ANGGOTA",
+          "textAlign": "center",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 27,
+          "fontWeight": "700",
+          "letterSpacing": 2
+        },
+        {
+          "type": "text",
+          "id": "E1KGm",
+          "x": 80,
+          "y": 177,
+          "name": "Judul",
+          "fill": "#FFFFFF",
+          "textGrowth": "fixed-width",
+          "width": 920,
+          "content": "Kelola simpanan\ndengan mudah",
+          "lineHeight": 1.17,
+          "textAlign": "center",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 66,
+          "fontWeight": "800"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 3,
+          "id": "qGs5l",
+          "x": 492,
+          "y": 370,
+          "name": "Aksen mint",
+          "fill": "#5FDEA9",
+          "width": 96,
+          "height": 6
+        },
+        {
+          "type": "rectangle",
+          "id": "y2pFAK",
+          "x": 196,
+          "y": 450,
+          "name": "Screenshot aplikasi asli",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/store_screenshoots/iPhone-14-PRO-pwa.basyainvestama.id (2).png",
+            "mode": "contain"
+          },
+          "width": 688,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "H2oe4",
+      "x": 13686,
+      "y": -1400,
+      "name": "Store screenshots / 03 / Investasi",
+      "clip": true,
+      "width": 1080,
+      "height": 1920,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 155,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "#003D40",
+            "position": 0
+          },
+          {
+            "color": "#006F69",
+            "position": 0.7
+          },
+          {
+            "color": "#0B9D8A",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "ellipse",
+          "id": "QhGbf",
+          "x": -250,
+          "y": 450,
+          "name": "Lingkaran dekoratif",
+          "fill": "#5FDEA91F",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "type": "ellipse",
+          "id": "sdBOX",
+          "x": 690,
+          "y": 1290,
+          "name": "Lingkaran aksen",
+          "fill": "#78E5BB12",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "type": "text",
+          "id": "ZTEOP",
+          "x": 95,
+          "y": 112,
+          "name": "Kategori",
+          "fill": "#A8EBD5",
+          "textGrowth": "fixed-width",
+          "width": 890,
+          "content": "PORTOFOLIO INVESTASI",
+          "textAlign": "center",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 27,
+          "fontWeight": "700",
+          "letterSpacing": 2
+        },
+        {
+          "type": "text",
+          "id": "JCG5m",
+          "x": 80,
+          "y": 177,
+          "name": "Judul",
+          "fill": "#FFFFFF",
+          "textGrowth": "fixed-width",
+          "width": 920,
+          "content": "Pantau perjalanan\ninvestasi Anda",
+          "lineHeight": 1.17,
+          "textAlign": "center",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 66,
+          "fontWeight": "800"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 3,
+          "id": "GQuXT",
+          "x": 492,
+          "y": 370,
+          "name": "Aksen mint",
+          "fill": "#5FDEA9",
+          "width": 96,
+          "height": 6
+        },
+        {
+          "type": "rectangle",
+          "id": "QNHen",
+          "x": 196,
+          "y": 450,
+          "name": "Screenshot aplikasi asli",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/store_screenshoots/iPhone-14-PRO-pwa.basyainvestama.id (1).png",
+            "mode": "contain"
+          },
+          "width": 688,
+          "height": 1402
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "VPNA0",
+      "x": 14866,
+      "y": -1400,
+      "name": "Store screenshots / 04 / Multiguna",
+      "clip": true,
+      "width": 1080,
+      "height": 1920,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 155,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "#003D40",
+            "position": 0
+          },
+          {
+            "color": "#006F69",
+            "position": 0.7
+          },
+          {
+            "color": "#0B9D8A",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "ellipse",
+          "id": "b1kCF",
+          "x": 460,
+          "y": 450,
+          "name": "Lingkaran dekoratif",
+          "fill": "#5FDEA91F",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "type": "ellipse",
+          "id": "RVIxv",
+          "x": -380,
+          "y": 1290,
+          "name": "Lingkaran aksen",
+          "fill": "#78E5BB12",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "type": "text",
+          "id": "CvpiX",
+          "x": 95,
+          "y": 112,
+          "name": "Kategori",
+          "fill": "#A8EBD5",
+          "textGrowth": "fixed-width",
+          "width": 890,
+          "content": "MULTIGUNA",
+          "textAlign": "center",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 27,
+          "fontWeight": "700",
+          "letterSpacing": 2
+        },
+        {
+          "type": "text",
+          "id": "b8aDQz",
+          "x": 80,
+          "y": 177,
+          "name": "Judul",
+          "fill": "#FFFFFF",
+          "textGrowth": "fixed-width",
+          "width": 920,
+          "content": "Lihat jadwal cicilan\nlebih praktis",
+          "lineHeight": 1.17,
+          "textAlign": "center",
+          "fontFamily": "Plus Jakarta Sans",
+          "fontSize": 66,
+          "fontWeight": "800"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 3,
+          "id": "bp5wr",
+          "x": 492,
+          "y": 370,
+          "name": "Aksen mint",
+          "fill": "#5FDEA9",
+          "width": 96,
+          "height": 6
+        },
+        {
+          "type": "rectangle",
+          "id": "M18LA",
+          "x": 196,
+          "y": 450,
+          "name": "Screenshot aplikasi asli",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "assets/store_screenshoots/iPhone-14-PRO-pwa.basyainvestama.id.png",
+            "mode": "contain"
+          },
+          "width": 688,
+          "height": 1402
+        }
+      ]
     }
   ],
   "themes": {

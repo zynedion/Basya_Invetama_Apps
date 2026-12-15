@@ -1,6 +1,8 @@
 # Kebijakan Privasi Basya Investama
 
-Tanggal berlaku dan terakhir diperbarui: 2 Desember 2026.
+Tanggal berlaku: 2 Desember 2026. Terakhir diperbarui: 11 Desember 2026.
+
+**Ingin menghapus akun dan data Basya Investama?** [Lihat langkah permintaan penghapusan akun dan data](#hapus-akun). Anda dapat mengajukan permintaan melalui email tanpa masuk atau memasang ulang aplikasi, atau melalui tombol **Bantuan** di halaman login untuk membuka chat WhatsApp admin Basya.
 
 ## 1. Tentang kebijakan ini
 
@@ -103,22 +105,43 @@ Setelah masa penyimpanan berakhir dan tidak ada kebutuhan atau kewajiban penyimp
 
 Pengelola tidak menerapkan retensi statistik penggunaan atau log akses karena data tersebut tidak dicatat pada sistem yang dikelolanya. Retensi teknis pada layanan Google mengikuti kebijakan Firebase. Menurut Firebase, pengenal instalasi untuk Cloud Messaging disimpan sampai pelanggan Firebase meminta penghapusannya melalui API; setelah permintaan tersebut, penghapusan dari sistem aktif dan cadangan dilakukan dalam 180 hari.
 
-## 7. Hak Anda dan permintaan penghapusan
+## 7. Penghapusan akun dan data serta hak Anda {#hapus-akun}
 
 Anda dapat menghubungi kontak privasi untuk meminta informasi tentang pemrosesan data, akses atau koreksi data, serta penghapusan akun dan data, sesuai hak dan ketentuan yang berlaku. Penarikan persetujuan atau pembatasan pemrosesan, apabila berlaku, dapat memengaruhi layanan yang membutuhkan data tersebut.
 
-Permintaan penghapusan akun dan data ditangani melalui email kontak privasi berikut.
+### Cara mengajukan permintaan
+
+Pilih salah satu jalur berikut untuk meminta penghapusan akun Basya Investama beserta data pribadi yang terkait. Kedua jalur ditangani oleh pengelola PT Mahirland Wastu Kencana.
+
+**Melalui email, tanpa perlu masuk atau memasang ulang aplikasi:**
 
 Untuk meminta penghapusan akun dan data Basya Investama:
 
-1. Kirim email ke info@basyainvestama.id dengan subjek “Permintaan Penghapusan Akun Basya Investama”.
+1. Kirim email ke [info@basyainvestama.id](mailto:info@basyainvestama.id) dengan subjek “Permintaan Penghapusan Akun Basya Investama”.
 2. Cantumkan nama dan nama pengguna atau nomor anggota agar akun dapat ditemukan. Jangan menyertakan kata sandi, OTP, atau dokumen identitas lengkap pada email awal.
 3. Pengelola memverifikasi kepemilikan akun melalui proses yang sesuai sebelum mengubah atau menghapus data.
 4. Pengelola menjelaskan hasil permintaan, data yang dihapus, serta data yang harus tetap disimpan beserta alasan dan masa penyimpanannya.
 
+**Melalui tombol Bantuan di aplikasi:**
+
+1. Buka halaman login aplikasi Basya Investama. Anda tidak perlu masuk ke akun untuk menggunakan tombol Bantuan.
+2. Ketuk **Bantuan** untuk membuka chat WhatsApp dengan admin Basya.
+3. Sampaikan “Saya ingin menghapus akun Basya Investama dan data pribadi yang terkait”, lalu cantumkan nama dan nama pengguna atau nomor anggota. Jangan mengirim kata sandi, OTP, atau dokumen identitas lengkap pada pesan awal.
+4. Admin membantu verifikasi kepemilikan akun dan menindaklanjuti permintaan melalui proses yang sama dengan permintaan email. Jika WhatsApp atau tombol Bantuan tidak dapat dibuka, gunakan email di atas.
+
+Apabila Anda memilih WhatsApp, nomor telepon dan isi pesan yang Anda kirim diproses melalui layanan WhatsApp sesuai [Kebijakan Privasi WhatsApp](https://www.whatsapp.com/legal/privacy-policy). Gunakan pesan hanya untuk informasi yang diperlukan dalam penanganan permintaan.
+
+### Data yang dihapus dan yang masih disimpan
+
+Permintaan mencakup penghapusan akun dan data pribadi terkait, termasuk data identitas dan profil, dokumen yang diunggah, informasi rekening, catatan keuangan, serta token notifikasi pada sistem pengelola, sepanjang data tersebut tidak lagi diperlukan dan tidak wajib disimpan. Penghapusan akun bukan sekadar pembekuan atau penonaktifan sementara.
+
+Data tertentu dapat tetap disimpan sesuai bagian 6: data akun dan profil hingga 24 bulan setelah penutupan untuk penanganan persoalan atau sengketa; korespondensi bantuan hingga 24 bulan setelah permintaan ditutup; serta catatan keuangan, dokumen identitas dan bukti pembayaran selama masih diperlukan untuk penyelesaian kewajiban, sengketa, atau kewajiban hukum. Salinan cadangan mengikuti jadwal penghapusan cadangan pengelola. Pengelola menjelaskan kategori, alasan, dan masa atau kriteria retensi yang berlaku pada permintaan Anda. Retensi teknis Firebase mengikuti ketentuan yang dijelaskan pada bagian 6.
+
+### Verifikasi dan waktu penanganan
+
 Pengelola melakukan verifikasi kepemilikan akun secara transparan dan memberikan pemberitahuan status secara berkala. Permintaan ditanggapi dan diselesaikan secepatnya, paling lambat 2 x 24 jam sejak diterima, sepanjang verifikasi kepemilikan akun selesai dan tidak ada kewajiban atau transaksi yang masih berjalan. Jika terdapat kendala verifikasi, kewajiban, atau transaksi yang belum selesai, pengelola tetap memberikan tanggapan dalam 2 x 24 jam dan memberitahukan status secara berkala. Penyelesaian kewajiban atau transaksi tersebut dilakukan berdasarkan persetujuan kedua belah pihak sebelum permintaan diselesaikan. Pengelola menjelaskan alasan dan masa penyimpanan data yang masih diperlukan; data tidak ditahan tanpa batas hanya karena ada transaksi yang belum selesai.
 
-Menghapus aplikasi atau keluar dari akun tidak sama dengan meminta penghapusan akun dan data di server. Permintaan penghapusan diajukan melalui kontak privasi di atas.
+Menghapus aplikasi atau keluar dari akun tidak sama dengan meminta penghapusan akun dan data di server. Permintaan penghapusan diajukan melalui email atau jalur Bantuan di atas.
 
 ## 8. Keamanan
 

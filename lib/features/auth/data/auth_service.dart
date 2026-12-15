@@ -219,4 +219,22 @@ class AuthService implements AuthGateway, SessionRecovery {
     await _sessions.clear();
     _current = null;
   }
+
+  /// The server already revoked JWT and FCM; only local cleanup is needed.
+  Future<void> clearDeletedAccount() async {
+    _blocked = true;
+    _generation++;
+    _cache.clear();
+    _current = null;
+    final pending = _renewing;
+    if (pending != null) {
+      try {
+        await pending;
+      } catch (_) {
+        /* Cleanup owns this session. */
+      }
+    }
+    await _sessions.clearCredentials();
+    await _sessions.clear();
+  }
 }

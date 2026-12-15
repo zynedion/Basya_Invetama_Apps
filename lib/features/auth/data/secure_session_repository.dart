@@ -25,6 +25,11 @@ class SecureSessionRepository {
 
   Future<void> clearPassword() => _storage.delete(key: _passwordKey);
 
+  Future<void> clearCredentials() => Future.wait([
+    _storage.delete(key: _usernameKey),
+    _storage.delete(key: _passwordKey),
+  ]);
+
   Future<void> save(AuthSession session) async {
     await Future.wait([
       _storage.write(key: _tokenKey, value: session.accessToken),

@@ -12,6 +12,7 @@ class ProfilePage extends StatelessWidget {
     this.loggingOut = false,
     this.onEditProfile,
     this.onChangePassword,
+    this.onDeleteAccount,
   });
 
   final AuthProfile? profile;
@@ -19,6 +20,7 @@ class ProfilePage extends StatelessWidget {
   final bool loggingOut;
   final VoidCallback? onEditProfile;
   final VoidCallback? onChangePassword;
+  final VoidCallback? onDeleteAccount;
 
   @override
   Widget build(BuildContext context) {
@@ -53,22 +55,47 @@ class ProfilePage extends StatelessWidget {
                 const SizedBox(height: 32),
                 const _SectionTitle('Pengaturan akun'),
                 const SizedBox(height: 14),
-                BasyaActionButton(
-                  label: 'Edit profil',
-                  icon: Icons.manage_accounts_outlined,
-                  style: BasyaActionStyle.emphasis,
-                  onPressed: onEditProfile,
-                  expand: true,
+                Material(
+                  color: Colors.white,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(AppTheme.cardRadius),
+                    side: const BorderSide(color: AppTheme.cardBorder),
+                  ),
+                  clipBehavior: Clip.antiAlias,
+                  child: Column(
+                    children: [
+                      _SettingsRow(
+                        label: 'Edit profil',
+                        icon: Icons.manage_accounts_outlined,
+                        onTap: loggingOut ? null : onEditProfile,
+                      ),
+                      const Divider(
+                        height: 1,
+                        indent: 72,
+                        endIndent: 16,
+                        color: AppTheme.cardBorder,
+                      ),
+                      _SettingsRow(
+                        label: 'Ganti password',
+                        icon: Icons.key_rounded,
+                        onTap: loggingOut ? null : onChangePassword,
+                      ),
+                      const Divider(
+                        height: 1,
+                        indent: 72,
+                        endIndent: 16,
+                        color: AppTheme.cardBorder,
+                      ),
+                      _SettingsRow(
+                        label: 'Hapus akun',
+                        icon: Icons.person_remove_outlined,
+                        danger: true,
+                        onTap: loggingOut ? null : onDeleteAccount,
+                      ),
+                    ],
+                  ),
                 ),
-                const SizedBox(height: 12),
-                BasyaActionButton(
-                  label: 'Ganti password',
-                  icon: Icons.key_rounded,
-                  style: BasyaActionStyle.secondary,
-                  onPressed: onChangePassword,
-                  expand: true,
-                ),
-                const SizedBox(height: 28),
+                const SizedBox(height: 24),
                 BasyaActionButton(
                   key: const ValueKey('temporary-logout-button'),
                   label: loggingOut ? 'Keluar...' : 'Keluar dari akun',
@@ -90,6 +117,71 @@ class ProfilePage extends StatelessWidget {
                 ),
               ],
             ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _SettingsRow extends StatelessWidget {
+  const _SettingsRow({
+    required this.label,
+    required this.icon,
+    this.onTap,
+    this.danger = false,
+  });
+  final String label;
+  final IconData icon;
+  final VoidCallback? onTap;
+  final bool danger;
+
+  @override
+  Widget build(BuildContext context) {
+    final color = onTap == null
+        ? AppTheme.muted
+        : danger
+        ? AppTheme.negative
+        : AppTheme.teal;
+    return Semantics(
+      button: true,
+      enabled: onTap != null,
+      child: InkWell(
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Row(
+            children: [
+              Container(
+                width: 40,
+                height: 40,
+                decoration: BoxDecoration(
+                  color: danger
+                      ? AppTheme.negative.withValues(alpha: 0.08)
+                      : AppTheme.neutralSurface,
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Icon(icon, size: 22, color: color),
+              ),
+              const SizedBox(width: 16),
+              Expanded(
+                child: Text(
+                  label,
+                  style: TextStyle(
+                    fontSize: 14,
+                    height: 1.4,
+                    fontWeight: FontWeight.w600,
+                    color: onTap == null
+                        ? AppTheme.muted
+                        : danger
+                        ? AppTheme.negative
+                        : AppTheme.ink,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 12),
+              Icon(Icons.chevron_right_rounded, color: color, size: 22),
+            ],
           ),
         ),
       ),
