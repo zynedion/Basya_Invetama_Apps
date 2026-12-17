@@ -114,6 +114,7 @@ class _MainContainerState extends State<MainContainer> {
 
   late HomeAudience _audience = widget.audience;
   int _selectedIndex = 0;
+  final _tabScrollControllers = <String, ScrollController>{};
   int _savingsRevision = 0;
   final _lastDestination = LastDestinationStore();
   bool _destinationChanged = false;
@@ -143,6 +144,9 @@ class _MainContainerState extends State<MainContainer> {
   @override
   void dispose() {
     _expirySubscription?.cancel();
+    for (final controller in _tabScrollControllers.values) {
+      controller.dispose();
+    }
     super.dispose();
   }
 
@@ -203,6 +207,21 @@ class _MainContainerState extends State<MainContainer> {
   }
 
   void _selectDestination(int index) {
+    final reselected = index == _selectedIndex;
+    final controller = _tabScrollControllers[_destinations[index].label];
+    if (controller != null && controller.hasClients) {
+      for (final position in controller.positions) {
+        if (reselected && !MediaQuery.disableAnimationsOf(context)) {
+          position.animateTo(
+            position.minScrollExtent,
+            duration: const Duration(milliseconds: 250),
+            curve: Curves.easeOutCubic,
+          );
+        } else {
+          position.jumpTo(position.minScrollExtent);
+        }
+      }
+    }
     _destinationChanged = true;
     setState(() => _selectedIndex = index);
     final userId = widget.profile?.id;
@@ -400,7 +419,16 @@ class _MainContainerState extends State<MainContainer> {
                     for (var index = 0; index < pages.length; index++)
                       TickerMode(
                         enabled: index == _selectedIndex,
-                        child: pages[index],
+                        child: PrimaryScrollController(
+                          controller: _tabScrollControllers.putIfAbsent(
+                            destinations[index].label,
+                            () => ScrollController(),
+                          ),
+                          automaticallyInheritForPlatforms: TargetPlatform
+                              .values
+                              .toSet(),
+                          child: pages[index],
+                        ),
                       ),
                   ],
                 ),

@@ -1,8 +1,8 @@
 # Kebijakan Privasi Basya Investama
 
-Tanggal berlaku: 2 Desember 2026. Terakhir diperbarui: 11 Desember 2026.
+Tanggal berlaku: 2 Desember 2026. Terakhir diperbarui: 17 Desember 2026.
 
-**Ingin menghapus akun dan data Basya Investama?** [Lihat langkah permintaan penghapusan akun dan data](#hapus-akun). Anda dapat mengajukan permintaan melalui email tanpa masuk atau memasang ulang aplikasi, atau melalui tombol **Bantuan** di halaman login untuk membuka chat WhatsApp admin Basya.
+**Ingin menghapus akun dan data Basya Investama?** [Lihat langkah permintaan penghapusan akun dan data](#hapus-akun). Di aplikasi, buka **Profil → Hapus akun** dan aktifkan **Ajukan penghapusan data pribadi**. Anda juga dapat mengajukan permintaan melalui email tanpa masuk atau memasang ulang aplikasi, atau melalui tombol **Bantuan** di halaman login untuk membuka chat WhatsApp admin Basya.
 
 ## 1. Tentang kebijakan ini
 
@@ -111,7 +111,15 @@ Anda dapat menghubungi kontak privasi untuk meminta informasi tentang pemrosesan
 
 ### Cara mengajukan permintaan
 
-Pilih salah satu jalur berikut untuk meminta penghapusan akun Basya Investama beserta data pribadi yang terkait. Kedua jalur ditangani oleh pengelola PT Mahirland Wastu Kencana.
+Pilih salah satu jalur berikut untuk meminta penghapusan akun Basya Investama beserta data pribadi yang terkait. Seluruh jalur ditangani oleh pengelola PT Mahirland Wastu Kencana.
+
+**Melalui halaman Profil di aplikasi:**
+
+1. Masuk ke akun Basya Investama, lalu buka halaman **Profil**.
+2. Pilih **Hapus akun** dan baca penjelasan mengenai dampak terhadap akun serta penyimpanan data transaksi.
+3. Aktifkan **Ajukan penghapusan data pribadi** jika Anda ingin meminta penghapusan data pribadi yang terkait dengan akun. Jika opsi ini tidak diaktifkan, proses hanya menonaktifkan akun tanpa mengajukan penghapusan data pribadi.
+4. Masukkan kata sandi akun pada formulir di aplikasi, lalu ketuk **Hapus akun** dan konfirmasikan melalui **Ya, hapus akun**. Jangan mengirim kata sandi melalui email atau WhatsApp.
+5. Setelah proses berhasil, akses akun dinonaktifkan dan permintaan penghapusan data pribadi, jika dipilih, ditindaklanjuti oleh pengelola. Penonaktifan akses tidak berarti seluruh data langsung terhapus. Data yang masih perlu disimpan mengikuti ketentuan retensi di bawah dan pada bagian 6.
 
 **Melalui email, tanpa perlu masuk atau memasang ulang aplikasi:**
 
@@ -141,7 +149,7 @@ Data tertentu dapat tetap disimpan sesuai bagian 6: data akun dan profil hingga 
 
 Pengelola melakukan verifikasi kepemilikan akun secara transparan dan memberikan pemberitahuan status secara berkala. Permintaan ditanggapi dan diselesaikan secepatnya, paling lambat 2 x 24 jam sejak diterima, sepanjang verifikasi kepemilikan akun selesai dan tidak ada kewajiban atau transaksi yang masih berjalan. Jika terdapat kendala verifikasi, kewajiban, atau transaksi yang belum selesai, pengelola tetap memberikan tanggapan dalam 2 x 24 jam dan memberitahukan status secara berkala. Penyelesaian kewajiban atau transaksi tersebut dilakukan berdasarkan persetujuan kedua belah pihak sebelum permintaan diselesaikan. Pengelola menjelaskan alasan dan masa penyimpanan data yang masih diperlukan; data tidak ditahan tanpa batas hanya karena ada transaksi yang belum selesai.
 
-Menghapus aplikasi atau keluar dari akun tidak sama dengan meminta penghapusan akun dan data di server. Permintaan penghapusan diajukan melalui email atau jalur Bantuan di atas.
+Menghapus aplikasi atau keluar dari akun tidak sama dengan meminta penghapusan akun dan data di server. Permintaan penghapusan diajukan melalui halaman Profil, email, atau jalur Bantuan di atas.
 
 ## 8. Keamanan
 
